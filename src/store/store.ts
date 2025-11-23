@@ -4,10 +4,11 @@ import { setupListeners } from "@reduxjs/toolkit/query"
 import { counterSlice } from "./redux/counter/counterSlice"
 import { feedbackSlice } from "./redux/feedback/feedbackSlice"
 import { randomJokesSlice } from "./redux/randomJokes/randomJokesSlice"
+import { adviceRandomizerSlice } from "./redux/adviceRandomize/adviceRandomizeSlice"
 
 // `combineSlices` automatically combines the reducers using
 // their `reducerPath`s, therefore we no longer need to call `combineReducers`.
-const rootReducer = combineSlices(counterSlice,feedbackSlice, randomJokesSlice)
+const rootReducer = combineSlices(counterSlice,feedbackSlice, randomJokesSlice,adviceRandomizerSlice)
 // Infer the `RootState` type from the root reducer
 export type RootState = ReturnType<typeof rootReducer>
 
